@@ -6,9 +6,9 @@ local held, boss, schwert = G.held, G.boss, G.schwert
 local S = require("winterwacht/stimmung")
 
 local KETTE = {
-    { clip = "hieb1", damage = 17, poise = 9, stop = 0.055, shake = 0.22, turn = 540 },
-    { clip = "hieb2", damage = 18, poise = 9, stop = 0.055, shake = 0.22, turn = 540 },
-    { clip = "hieb3", damage = 30, poise = 18, stop = 0.095, shake = 0.45, turn = 360 },
+    { clip = "hieb1", damage = 17, poise = 9, stop = 0.055, shake = 0.22, turn = 540, swing = "hieb" },
+    { clip = "hieb2", damage = 18, poise = 9, stop = 0.055, shake = 0.22, turn = 540, swing = "hieb" },
+    { clip = "hieb3", damage = 30, poise = 18, stop = 0.095, shake = 0.45, turn = 360, swing = "hieb" },
 }
 
 local SCHWER = { clip = "schwer", damage = 46, poise = 34, stop = 0.13, shake = 0.6, turn = 420, swing = "hieb_schwer" }
