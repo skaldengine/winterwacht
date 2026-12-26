@@ -1,16 +1,16 @@
 # ---------------- Arena
-[[entity]]
+[[object]]
 name = "platz"
 model = "platz"
 snow = 0.45
 
-[[entity]]
+[[object]]
 name = "bann"
 model = "bannkreis"
 snow = 0
 glow = 0.0
 
-[[entity]]
+[[object]]
 name = "altar"
 model = "altar"
 pos = [0, -0.02, 0]
@@ -18,7 +18,7 @@ rot = [22.5, 0, 0]
 snow = 0.7
 collider = { shape = "cylinder", size = [0.80, 0.6], offset = [0, 0.6, 0] }
 
-[[entity]]
+[[object]]
 name = "schwert"
 model = "sword"
 pos = [0, 1.43, 0]
@@ -26,7 +26,7 @@ rot = [0, 0, -90]
 glow = 0.6
 snow = 0.0
 
-[[entity]]
+[[object]]
 name = "boss"
 character = "waechter"
 pos = [0, 0, -7.1]
@@ -34,14 +34,14 @@ rot = [180, 0, 0]
 ground = true
 tags = ["boss"]
 
-[[entity]]
-name = "held"
+[[object]]
+name = "hero"
 character = "wanderer"
 pos = [3.0, 0, 37.5]
 ground = true
 tags = ["held"]
 
-[[entity]]
+[[object]]
 name = "menhir_0"
 model = "menhir0"
 pos = [6.56, 0.00, 12.26]
@@ -52,7 +52,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_1"
 model = "menhir3"
 pos = [12.06, 0.00, 6.92]
@@ -63,7 +63,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_2"
 model = "menhir2"
 pos = [13.89, 0.00, 0.64]
@@ -74,7 +74,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_3"
 model = "menhir1"
 pos = [12.76, 0.00, -5.52]
@@ -85,7 +85,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_4"
 model = "menhir0"
 pos = [-6.07, 0.00, 12.51]
@@ -96,7 +96,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_5"
 model = "menhir3"
 pos = [-12.09, 0.00, 6.86]
@@ -107,7 +107,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_6"
 model = "menhir2"
 pos = [-13.81, 0.00, 1.59]
@@ -118,7 +118,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "menhir_7"
 model = "menhir1"
 pos = [-12.75, 0.00, -5.53]
@@ -129,7 +129,7 @@ snow = 0.8
 collider = { shape = "cylinder", size = [0.75, 2.10], offset = [0, 2.10, 0] }
 tags = ["rune"]
 
-[[entity]]
+[[object]]
 name = "tor"
 model = "tor"
 pos = [0.00, 0.00, 16.20]
@@ -137,7 +137,7 @@ rot = [0, 0, 0]
 ground = true
 snow = 0.8
 
-[[entity]]
+[[object]]
 name = "schale_0"
 model = "schale"
 pos = [7.57, 0.00, 7.57]
@@ -149,7 +149,7 @@ glow = 1.0
 tags = ["schale"]
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "schale_1"
 model = "schale"
 pos = [-7.57, 0.00, 7.57]
@@ -161,7 +161,7 @@ glow = 1.0
 tags = ["schale"]
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "schale_2"
 model = "schale"
 pos = [-7.35, 0.00, -7.35]
@@ -173,7 +173,7 @@ glow = 1.0
 tags = ["schale"]
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "schale_3"
 model = "schale"
 pos = [7.35, 0.00, -7.35]
@@ -185,7 +185,7 @@ glow = 1.0
 tags = ["schale"]
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "schale_4"
 model = "schale"
 pos = [-3.70, 0.00, 18.10]
@@ -197,7 +197,7 @@ glow = 1.0
 tags = ["schale"]
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "schale_5"
 model = "schale"
 pos = [3.70, 0.00, 18.10]
@@ -209,7 +209,7 @@ glow = 1.0
 tags = ["schale"]
 fire = { pos = [0, 1.2, 0], scale = 1.05, power = 11 }
 
-[[entity]]
+[[object]]
 name = "eis_0"
 model = "eis0"
 pos = [0.96, -0.12, -6.92]
@@ -219,7 +219,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_1"
 model = "eis1"
 pos = [0.98, -0.12, -5.92]
@@ -229,7 +229,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_2"
 model = "eis0"
 pos = [-0.04, -0.12, -5.68]
@@ -239,7 +239,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_3"
 model = "eis1"
 pos = [-0.72, -0.12, -6.00]
@@ -249,7 +249,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_4"
 model = "eis0"
 pos = [-1.55, -0.12, -6.77]
@@ -259,7 +259,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_5"
 model = "eis1"
 pos = [-0.96, -0.12, -7.38]
@@ -269,7 +269,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_6"
 model = "eis0"
 pos = [-0.33, -0.12, -8.11]
@@ -279,7 +279,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_7"
 model = "eis1"
 pos = [0.03, -0.12, -8.27]
@@ -289,7 +289,7 @@ ground = true
 snow = 0.35
 tags = ["bannEis"]
 
-[[entity]]
+[[object]]
 name = "eis_8"
 model = "eis0"
 pos = [0.91, -0.12, -7.91]
@@ -348,12 +348,12 @@ wind = true
 path = [[0, 10], [1.3, 24], [3, 36]]
 path_width = 1.8
 
-[[entity]]
+[[object]]
 pos = [-2.35, 0, 16.2]
 ground = true
 collider = { shape = "box", size = [0.50, 2.00, 0.50], offset = [0, 2.00, 0] }
 
-[[entity]]
+[[object]]
 pos = [2.35, 0, 16.2]
 ground = true
 collider = { shape = "box", size = [0.50, 2.00, 0.50], offset = [0, 2.00, 0] }

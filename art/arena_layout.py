@@ -10,7 +10,7 @@ out = []
 
 def e(model, x, z, yaw=0, y=0.0, nick=0, roll=0, sc=1.0, snow=0.8, col=None, name=None, extra=""):
     s = (
-        "[[entity]]\n"
+        "[[object]]\n"
         + (f'name = "{name}"\n' if name else "")
         + f'model = "{model}"\npos = [{x:.2f}, {y:.2f}, {z:.2f}]\nrot = [{yaw:.0f}, {nick:.0f}, {roll:.0f}]\n'
         + (f"scale = {sc:.2f}\n" if sc != 1 else "")
@@ -53,7 +53,7 @@ for i, g in enumerate((62, 32, 4, -24, 118, 148, 176, 204)):
     )
 e("tor", 0, 16.2, 0, name="tor", col=None)
 for s in (-1, 1):
-    out.append(f"[[entity]]\npos = [{s * 2.35}, 0, 16.2]\nground = true\ncollider = {box(0.5, 2, 0.5)}\n")
+    out.append(f"[[object]]\npos = [{s * 2.35}, 0, 16.2]\nground = true\ncollider = {box(0.5, 2, 0.5)}\n")
 e("zapfen0", -1.35, 16.2, 0, y=5.35, roll=-38, snow=0.6)
 e("zapfen1", -2.36, 15.70, 0, y=3.52, snow=0.6)
 for x, m, sc in ((-7.4, "pfeiler1", 1), (-4.3, "pfeiler0", 1), (4.3, "pfeiler0", 1.0), (7.4, "pfeiler2", 1.05)):
@@ -147,40 +147,40 @@ for k in range(9):
         extra='tags = ["bannEis"]\n',
     )
 arena = "\n".join(out)
-p = os.path.join(os.path.dirname(__file__), "..", "..", "scenes", "winterwacht", "arena.toml")
+p = os.path.join(os.path.dirname(__file__), "..", "scenes", "winterwacht", "arena.toml")
 kopf = """# ---------------- Arena
-[[entity]]
+[[object]]
 name = "platz"
 model = "platz"
 snow = 0.45
-[[entity]]
+[[object]]
 name = "bann"
 model = "bannkreis"
 snow = 0
 glow = 0.0
-[[entity]]
+[[object]]
 name = "altar"
 model = "altar"
 pos = [0, -0.02, 0]
 rot = [22.5, 0, 0]
 snow = 0.7
 collider = { shape = "cylinder", size = [0.80, 0.6], offset = [0, 0.6, 0] }
-[[entity]]
+[[object]]
 name = "schwert"
 model = "sword"
 pos = [0, 1.43, 0]
 rot = [0, 0, -90]
 glow = 0.6
 snow = 0.0
-[[entity]]
+[[object]]
 name = "boss"
 character = "waechter"
 pos = [0, 0, -7.1]
 rot = [180, 0, 0]
 ground = true
 tags = ["boss"]
-[[entity]]
-name = "held"
+[[object]]
+name = "hero"
 character = "wanderer"
 pos = [3.0, 0, 37.5]
 ground = true

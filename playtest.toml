@@ -1,5 +1,5 @@
 # What the players of `skald playtest` know about this game. All keys: skald docs playtest
-hero = "held"
+hero = "hero"
 enemies = ["boss"]
 reach = 2.8
 won = "store.gewonnen"

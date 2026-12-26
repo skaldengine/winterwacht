@@ -3,16 +3,16 @@
 time = 5.5
 from = [2.0, -1.12, 34.9]
 to = [2.2, -1.10, 35.1]
-look = "held:head"
+look = "hero:head"
 fov = 30
 aperture = 0.8
-focus = "held:head"
+focus = "hero:head"
 line = [{ who = "Wanderer", text = "Drei Nächte. Und das Holz geht zu Ende.", t = 1.2 }]
 [[shot]]
 time = 4.6
 from = [4.9, 0.2, 39.6]
 to = [4.6, 0.5, 39.8]
-look = "held:chest"
+look = "hero:chest"
 look_to = [1.8, 0.8, 26]
 fov = 44
 event = "aufstehen"

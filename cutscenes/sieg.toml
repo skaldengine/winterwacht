@@ -2,7 +2,7 @@
 time = 6
 from = [1.6, 1.3, -2.6]
 to = [2.2, 1.6, -3.4]
-look = "held:head"
+look = "hero:head"
 fov = 36
 aperture = 0.5
 event = "abgang"

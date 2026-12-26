@@ -79,6 +79,6 @@ Use `skald compare --accept` only after looking at the pictures in `cache/compar
 
 ## This game
 
-It was made with Skald 0.2.1. Models, textures and sounds are not in Git: `python art/assets.py` fetches them.
+It is made for Skald 0.3.0. Models, textures and sounds are not in Git: `python art/assets.py` fetches them.
 
-The programs in `art/` make the models and do not belong to the finished game. File names and comments are German.
+The programs in `art/` make the models and do not belong to the finished game. File names and comments are German. A program that writes a scene writes `[[object]]`.
