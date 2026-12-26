@@ -21,27 +21,27 @@ fov = 45
 [fire]
 pos = [3.0, -1.42, 36.0]
 
-[[entity]]
+[[object]]
 name = "boden"
 model = "terrain"
-[[entity]]
+[[object]]
 name = "berge"
 model = "mountains"
-[[entity]]
+[[object]]
 name = "lagerfeuer"
 model = "campfire"
 pos = [3.0, 0.0, 36.0]
 ground = true
 glow = 1.0
 snow = 0
-[[entity]]
+[[object]]
 name = "holzstapel"
 model = "woodpile"
 pos = [4.5, 0.0, 35.2]
 rot = [35, 0, 0]
 ground = true
 snow = 0.25
-[[entity]]
+[[object]]
 name = "baumstamm"
 model = "fallen_log"
 pos = [1.2, 0.0, 37.2]
