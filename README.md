@@ -18,7 +18,7 @@ All pictures are taken from the running game.
 
 **From this repository**, to change it:
 
-1. Get [Skald 0.2.1](https://github.com/skaldengine/skald/releases/tag/v0.2.1), unpack it and add its folder to your `PATH`. Skald is an early alpha for Windows and needs a graphics card with mesh shaders and ray tracing: GeForce RTX 20, Radeon RX 6000, Intel Arc A or newer. So far it has only been tried on an Intel Arc A750. `skald doctor` says whether your computer can run it.
+1. Get [Skald 0.3.0](https://github.com/skaldengine/skald/releases/tag/v0.3.0), unpack it and add its folder to your `PATH`. Skald is an early alpha for Windows and needs a graphics card with mesh shaders and ray tracing: GeForce RTX 20, Radeon RX 6000, Intel Arc A or newer. So far it has only been tried on an Intel Arc A750. `skald doctor` says whether your computer can run it.
 2. Clone this repository and fetch the models, textures and sounds. They are too large for Git, so they are in a release of the engine. The script needs Python 3.11 or newer, downloads 3.2 GB and unpacks the 2.5 GB this game uses:
 
    ```sh
@@ -61,7 +61,7 @@ skald test     # the bots play the game
 | [`cutscenes/`](cutscenes) | Cameras, words and moves on one timeline |
 | [`bots/kaempfer.luau`](bots/kaempfer.luau), [`bots/steher.luau`](bots/steher.luau) | A bot that plays the story and wins, and one that does not defend itself |
 
-File names and comments are German. The [table of German words](https://github.com/skaldengine/skald/blob/main/docs/en/getting-started.md#german-words-you-will-meet) helps. [AGENTS.md](AGENTS.md) has the way to work for coding agents, `skald docs` the whole manual.
+File names, the names in scripts and the comments are German. What belongs to the engine is English. [AGENTS.md](AGENTS.md) has the way to work for coding agents, `skald docs` the whole manual.
 
 ### How the models were made
 
