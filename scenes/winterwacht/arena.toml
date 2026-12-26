@@ -35,7 +35,7 @@ ground = true
 tags = ["boss"]
 
 [[entity]]
-name = "held"
+name = "hero"
 character = "wanderer"
 pos = [3.0, 0, 37.5]
 ground = true

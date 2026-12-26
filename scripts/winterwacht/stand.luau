@@ -8,7 +8,7 @@ return {
     heals = 3,
     armed = false,
     combo = 0,
-    held = world:find("held"),
+    held = world:find("hero"),
     boss = world:find("boss"),
     schwert = world:find("schwert"),
     altar = world:find("altar"),

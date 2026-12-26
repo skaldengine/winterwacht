@@ -1,11 +1,11 @@
--- szene: winterwacht
--- zeit: 120
+-- scene: winterwacht
+-- time: 120
 -- Zieht das Schwert und wehrt sich nicht: der Wächter muss den Helden besiegen, danach geht es in der Arena weiter.
 local WEG = { v3(1.3, 0, 24), v3(0.3, 0, 13), v3(0, 0, 1.45) }
 local i, t, kampf = 1, 0, 0
 return function(dt)
     t += dt
-    local held = world:find("held")
+    local held = world:find("hero")
     if store.checkpoint == "arena" then
         kampf += dt
         if store.steher_fiel and held.clip ~= "tod" and kampf > 3 then

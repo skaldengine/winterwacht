@@ -20,7 +20,7 @@ fov = 38
 name = "boden"
 model = "terrain"
 [[entity]]
-name = "held"
+name = "hero"
 character = "wanderer"
 ground = true
 [[entity]]

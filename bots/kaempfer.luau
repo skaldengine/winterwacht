@@ -1,12 +1,12 @@
--- szene: winterwacht
--- zeit: 420
+-- scene: winterwacht
+-- time: 420
 -- Spielt die Geschichte einmal durch: aufstehen, zum Altar laufen, Schwert ziehen, Boss besiegen.
 local combat = require("skald/combat")
 local t, gefallen = 0, false
 
 local function hin(p)
     -- Eingabe ist relativ zur Kamera
-    local held = world:find("held")
+    local held = world:find("hero")
     local d = flat(p - held.pos)
     if vector.magnitude(d) < 0.1 then return 0, 0 end
     d = vector.normalize(d)
@@ -18,7 +18,7 @@ local WEG = { v3(1.3, 0, 24), v3(0.3, 0, 13), v3(0, 0, 1.45) }
 local i = 1
 return function(dt)
     t += dt
-    local held, boss = world:find("held"), world:find("boss")
+    local held, boss = world:find("hero"), world:find("boss")
     if store.gewonnen then pass("Boss besiegt nach " .. math.floor(t) .. " s, " .. (store.bot_tode or 0) .. " Tode") end
     if store.checkpoint ~= "arena" then
         local p = WEG[i]
